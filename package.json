@@ -1,0 +1,28 @@
+{
+  "name": "icd-drift-ledger",
+  "version": "1.0.0",
+  "description": "对病案首页（ICD-10 国标版）、主要诊断编码、医保结算清单（医保版编码）三套编码体系进行跨库逐条比对，生成编码漂移台账，标注漂移距离和临床意义，辅助 DRG/DIP 付费口径对齐。",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "cli": "ts-node src/cli.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/lodash": "^4.17.24",
+    "@types/node": "^25.6.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  },
+  "dependencies": {
+    "commander": "^14.0.3",
+    "csv-parse": "^6.2.1",
+    "lodash": "^4.18.1",
+    "xlsx": "^0.18.5"
+  }
+}
